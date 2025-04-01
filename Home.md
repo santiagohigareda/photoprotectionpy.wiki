@@ -8,6 +8,6 @@ The PhotoprotectionPy package is free software distributed under the Apache Lice
 
 To cite PhotoprotectionPy, please use the following reference:
 ```
-Guerrero-Higareda, S. (2025). PhotoprotectionPy (Version 1.1.4) [Python].
+Guerrero-Higareda, S. (2025). PhotoprotectionPy (Version 1.1.5) [Python].
   https://github.com/santiagohigareda/photoprotectionpy
 ```
